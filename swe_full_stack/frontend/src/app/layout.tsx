@@ -21,17 +21,10 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'CVEase - Create and Test CVs',
-  description: 'Create beautiful CVs and test them against ATS systems',
+  title: 'Mold Detector Dashboard',
+  description: 'IoT Mold Detection System - Real-time Monitoring',
   manifest: '/manifest.json',
-  appleWebApp: {
-    capable: true,
-    statusBarStyle: 'default',
-    title: 'CVEase'
-  },
-  formatDetection: {
-    telephone: false
-  }
+  themeColor: '#10b981', // Green theme
 };
 
 export default function RootLayout({

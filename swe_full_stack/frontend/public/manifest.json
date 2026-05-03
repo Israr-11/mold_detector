@@ -1,11 +1,13 @@
 {
-  "name": "CVEase",
-  "short_name": "CVEase",
-  "description": "Create and Test CVs",
+  "name": "Mold Detector Dashboard",
+  "short_name": "MoldDetect",
+  "description": "IoT Mold Detection System - Real-time Monitoring",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#3b82f6",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "scope": "/",
   "icons": [
     {
       "src": "/icons/icon-192x192.png",
@@ -16,7 +18,8 @@
     {
       "src": "/icons/icon-512x512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

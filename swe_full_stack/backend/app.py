@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routes import telemetry_routes
+from routes import telemetry_routes, device_routes
 from services.simulator import start_simulator_background
 from config.database import engine, Base
 
@@ -8,8 +8,8 @@ from config.database import engine, Base
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="IOTConnect - Mold Detector", 
-    version="2.0.0",
+    title="Mold Detector", 
+    version="1.0.0",
     description="IoT Mold Detection System with Real-time Risk Analysis"
 )
 
@@ -24,13 +24,16 @@ app.add_middleware(
 
 # INCLUDE ROUTES
 app.include_router(telemetry_routes.router, prefix="/api", tags=["telemetry"])  # NEW
+app.include_router(device_routes.router, prefix="/api", tags=["devices"])  # NEW
 
 @app.get("/")
 def read_root():
     return {
-        "message": "IOTConnect Mold Detector API",
-        "version": "2.0.0",
+        "message": "Mold Detector API",
+        "version": "1.0.0",
         "endpoints": {
+            "create_device": "/api/devices",
+            "list_devices": "/api/devices",
             "telemetry_ingestion": "/api/telemetry",
             "latest_reading": "/api/telemetry/latest",
             "history": "/api/telemetry/history",

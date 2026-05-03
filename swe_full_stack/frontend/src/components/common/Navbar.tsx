@@ -43,7 +43,7 @@ export default function Navbar() {
   }, [pathname]);
   
   const handleSignUp = () => {
-    alert("Sign up for CVEase");
+    alert("Sign up for MoldeX is currently unavailable. Please contact us at  support@moldex.com for more information.");
   };
   
   const handleLinkClick = () => {
@@ -52,8 +52,6 @@ export default function Navbar() {
   
   const navLinks = [
     { title: "Home", href: "/", active: pathname === '/' },
-    { title: "CV", href: "/post", active: pathname === '/post' },
-    { title: "ATS", href: "/carousel", active: pathname === '/carousel' },
   ];
 
   return (

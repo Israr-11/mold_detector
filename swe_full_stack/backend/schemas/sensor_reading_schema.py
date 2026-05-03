@@ -40,7 +40,7 @@ class ReadingResponse(ReadingBase):
     timestamp: datetime
     
     class Config:
-        orm_mode = True
+        from_attributes = True
 
 class ReadingHistoryResponse(BaseModel):
     """

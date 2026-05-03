@@ -5,7 +5,8 @@ const pwaConfig = withPWA({
   dest: 'public',
   register: true,
   skipWaiting: true,
-  disable: process.env.NODE_ENV === 'development'
+  disable: false, // ✅ Enable PWA in dev mode for testing
+  // disable: process.env.NODE_ENV === 'development' // Use this in production
 });
 
 const nextConfig: NextConfig = {

@@ -1,6 +1,7 @@
 from fastapi import APIRouter, Depends, Query, WebSocket, WebSocketDisconnect
 from typing import Optional, List
 from sqlalchemy.orm import Session
+from models.device import Device
 import json
 import asyncio
 

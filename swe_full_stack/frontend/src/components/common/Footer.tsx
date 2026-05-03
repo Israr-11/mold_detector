@@ -1,5 +1,6 @@
 'use client'
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { 
   FaFacebookF, 
   FaTwitter, 
@@ -85,7 +86,7 @@ export default function Footer() {
         <div className="container mx-auto px-4 md:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:justify-between md:items-center">
             <p className="text-xs md:text-sm mb-2 md:mb-0 text-center md:text-left">
-              &copy; {currentYear} <a href="/" className="font-medium">CVEase</a>. All rights reserved.
+              &copy; {currentYear} <Link href="/" className="font-medium">Mold</Link>. All rights reserved.
             </p>
             <p className="text-xs md:text-sm text-center md:text-right flex items-center justify-center md:justify-end">
               Made with 
